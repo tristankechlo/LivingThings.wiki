@@ -8,4 +8,3 @@
   * [Ostrich](https://github.com/tristankechlo/Living-Things/wiki/Ostrich)
   * [Flamingo](https://github.com/tristankechlo/Living-Things/wiki/Flamingo)
   * [Crab](https://github.com/tristankechlo/Living-Things/wiki/Crab)
-* [Roadmap](https://github.com/tristankechlo/Living-Things/wiki)
