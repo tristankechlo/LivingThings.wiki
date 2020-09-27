@@ -1,5 +1,5 @@
-* [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-* [Mobs](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* [Home](https://github.com/tristankechlo/Living-Things/wiki)
+* [Mobs](https://github.com/tristankechlo/Living-Things/wiki)
   * [Elephant](https://github.com/tristankechlo/Living-Things/wiki/Elephant)
   * [Giraffe](https://github.com/tristankechlo/Living-Things/wiki/Giraffe)
   * [Lion](https://github.com/tristankechlo/Living-Things/wiki/Lion)
@@ -8,4 +8,4 @@
   * [Ostrich](https://github.com/tristankechlo/Living-Things/wiki/Ostrich)
   * [Flamingo](https://github.com/tristankechlo/Living-Things/wiki/Flamingo)
   * [Crab](https://github.com/tristankechlo/Living-Things/wiki/Crab)
-* [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* [Roadmap](https://github.com/tristankechlo/Living-Things/wiki)
