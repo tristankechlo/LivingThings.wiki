@@ -1,5 +1,5 @@
 * [Home](https://github.com/tristankechlo/Living-Things/wiki)
-* [Mobs](https://github.com/tristankechlo/Living-Things/wiki)
+* [Mobs](https://github.com/tristankechlo/Living-Things/wiki/Mob-Overview)
   * [Elephant](https://github.com/tristankechlo/Living-Things/wiki/Elephant)
   * [Giraffe](https://github.com/tristankechlo/Living-Things/wiki/Giraffe)
   * [Lion](https://github.com/tristankechlo/Living-Things/wiki/Lion)
