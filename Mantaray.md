@@ -1,1 +1,1 @@
-Mantaray
+![Mantaray](https://i.ibb.co/N2mYsZp/Mantaray.png)
