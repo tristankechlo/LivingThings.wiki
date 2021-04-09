@@ -1,1 +1,1 @@
-Elephant
+![Elephant](https://i.ibb.co/Yhz1wF8/Elephant.png)
