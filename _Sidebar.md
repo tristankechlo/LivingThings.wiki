@@ -1,3 +1,6 @@
 * [Home](https://github.com/tristankechlo/Living-Things/wiki)
 * [Mobs](https://github.com/tristankechlo/Living-Things/wiki/Mobs)
+  * [Passive](https://github.com/tristankechlo/Living-Things/wiki/Mobs#passive-mobs)
+  * [Neutral](https://github.com/tristankechlo/Living-Things/wiki/Mobs#neutral-mobs)
+  * [Hostile](https://github.com/tristankechlo/Living-Things/wiki/Mobs#hostile-mobs)
 * [Items](https://github.com/tristankechlo/Living-Things/wiki/Items)
