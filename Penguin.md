@@ -1,1 +1,1 @@
-Penguin
+![Penguin](https://i.ibb.co/5KMtgqk/Penguin.png)
