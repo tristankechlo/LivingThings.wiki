@@ -1,5 +1,5 @@
 # LivingThings Wiki
-
+small description
 ## Mobs
 | [Elephant](https://github.com/tristankechlo/Living-Things/wiki/Elephant) | [Giraffe](https://github.com/tristankechlo/Living-Things/wiki/Giraffe) | [Lion](https://github.com/tristankechlo/Living-Things/wiki/Lion) | [Shark](https://github.com/tristankechlo/Living-Things/wiki/Shark) | [Penguin](https://github.com/tristankechlo/Living-Things/wiki/Penguin) |
 | :-: | :-: | :-: | :-: | :-: |
