@@ -1,1 +1,1 @@
-Ostrich
+![Ostrich](https://i.ibb.co/qMcFPMW/Ostrich.png)
