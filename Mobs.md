@@ -1,15 +1,8 @@
-* [Elephant](https://github.com/tristankechlo/Living-Things/wiki/Elephant)
-* [Giraffe](https://github.com/tristankechlo/Living-Things/wiki/Giraffe)
-* [Lion](https://github.com/tristankechlo/Living-Things/wiki/Lion)
-* [Shark](https://github.com/tristankechlo/Living-Things/wiki/Shark)
-* [Penguin](https://github.com/tristankechlo/Living-Things/wiki/Penguin)
-* [Ostrich](https://github.com/tristankechlo/Living-Things/wiki/Ostrich)
-* [Flamingo](https://github.com/tristankechlo/Living-Things/wiki/Flamingo)
-* [Crab](https://github.com/tristankechlo/Living-Things/wiki/Crab)
-* [Mantaray](https://github.com/tristankechlo/Living-Things/wiki/Mantaray)
-* [Raccoon](https://github.com/tristankechlo/Living-Things/wiki/Raccoon)
-* [Owl](https://github.com/tristankechlo/Living-Things/wiki/Owl)
-* [Ancient Blaze](https://github.com/tristankechlo/Living-Things/wiki/Ancient-Blaze)
-* [Koala](https://github.com/tristankechlo/Living-Things/wiki/Koala)
-* [Snail](https://github.com/tristankechlo/Living-Things/wiki/Snail)
-* [Monkey](https://github.com/tristankechlo/Living-Things/wiki/Monkey)
+
+| [Elephant](https://github.com/tristankechlo/Living-Things/wiki/Elephant) | [Giraffe](https://github.com/tristankechlo/Living-Things/wiki/Giraffe) | [Lion](https://github.com/tristankechlo/Living-Things/wiki/Lion) | [Shark](https://github.com/tristankechlo/Living-Things/wiki/Shark) | [Penguin](https://github.com/tristankechlo/Living-Things/wiki/Penguin) |
+| :-: | :-: | :-: | :-: | :-: |
+| ![Elephant](https://i.ibb.co/C1ZPk58/x150-elephant-screenshot-saddled.png) | ![Giraffe](https://i.ibb.co/7KVzm3X/x150-giraffe-screenshot.png) | ![Lion](https://i.ibb.co/G7xCNYp/x150-lion-screenshot.png) | ![Shark](https://i.ibb.co/bdPLmJ5/x150-shark-screenshot.png) | ![Penguin](https://i.ibb.co/sbtdkFv/x150-penguin-screenshot.png) |
+| **[Ostrich](https://github.com/tristankechlo/Living-Things/wiki/Ostrich)** | **[Flamingo](https://github.com/tristankechlo/Living-Things/wiki/Flamingo)** | **[Crab](https://github.com/tristankechlo/Living-Things/wiki/Crab)** | **[Mantaray](https://github.com/tristankechlo/Living-Things/wiki/Mantaray)** | **[Raccoon](https://github.com/tristankechlo/Living-Things/wiki/Raccoon)** |
+| ![Ostrich](https://i.ibb.co/4YZ3Jjb/x150-ostrich-screenshot.png) | ![Flamingo](https://i.ibb.co/CsbSpzh/x150-flamingo-screenshot.png) | ![Crab](https://i.ibb.co/ZgktRkJ/x150-crab-screenshot.png) | ![Mantaray](https://i.ibb.co/kMRm8b1/x150-mantaray-screenshot.png) | ![Raccoon](https://i.ibb.co/wNVkBd4/x150-raccoon-screenshot.png) |
+| **[Owl](https://github.com/tristankechlo/Living-Things/wiki/Owl)** | **[Ancient Blaze](https://github.com/tristankechlo/Living-Things/wiki/Ancient-Blaze)** | **[Koala](https://github.com/tristankechlo/Living-Things/wiki/Koala)** | **[Snail](https://github.com/tristankechlo/Living-Things/wiki/Snail)** | **[Monkey](https://github.com/tristankechlo/Living-Things/wiki/Monkey)** |
+| ![Owl](https://i.ibb.co/Y831ZD5/x150-owl-brown-screenshot.png) | ![Ancient Blaze](https://i.ibb.co/tmNFGCg/x150-ancient-blaze-screenshot.png) | ![Koala](https://i.ibb.co/wNVkBd4/x150-raccoon-screenshot.png) | x | ![Monkey](https://i.ibb.co/Jpn5BF8/x150-monkey-screenshot.png) |
