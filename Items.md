@@ -8,14 +8,38 @@
 | [![Elephant Meat](https://i.ibb.co/3ycCS6F/x150-elephant.png)](https://github.com/tristankechlo/Living-Things/wiki/Items#elephant-meat) | [![Cooked Elephant Meat](https://i.ibb.co/YDyz3t5/x150-cooked-elephant.png)](https://github.com/tristankechlo/Living-Things/wiki/Items#cooked-elephant-meat) | | | |
 
 ## Lexicon
+"recipe image"  
+the mod [Patchouli (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/patchouli) is needed to open the lexicon  
+the lexicon can be used to find info about mobs and items ingame  
+you can right-click any LivingThings mob with the lexicon and the corresponding page will open  
+
 ## Shark Tooth
+can be dropped by a [[Sharks|Shark]] when they die  
+can be used to craft arrows instead of the flint  
+
 ## Ostrich Egg
+can be stolen from an ostrich nest(right-clicking), when there is an egg inside  
+can be placed in an ostrich nest, a baby ostrich will hatch after some time  
+
 ## Ancient Helmet
+dropped by an [[Ancient-Blaze|Ancient-Blaze]] when it dies  
+gives the player the fire-resistance effect while the helmet is worn  
+
 ## Crab Shell
+
 ## Ostrich Meat
+
 ## Cooked Ostrich Meat
+can be obtained by cooking Raw Ostrich Meat  
+
 ## Banana
+
 ## Crab Meat
+
 ## Cooked Crab Meat
+can be obtained by cooking Raw Crab Meat  
+
 ## Elephant Meat
+
 ## Cooked Elephant Meat
+can be obtained by cooking Raw Elephant Meat  
