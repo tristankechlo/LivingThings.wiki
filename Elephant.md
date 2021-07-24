@@ -1,5 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/C1ZPk58/x150-elephant-screenshot-saddled.png">  
-  
+<img align="right" width="200" height="200" src="https://i.ibb.co/C1ZPk58/x150-elephant-screenshot-saddled.png"></br>
 ## Health
  - 60 points ( ![][heart] * 30 )
 ## Damage
