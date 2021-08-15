@@ -15,7 +15,8 @@ you can right-click any LivingThings mob with the lexicon and the corresponding 
 
 ## Shark Tooth
 can be dropped by a [[Sharks|Shark]] when they die  
-can be used to craft arrows instead of the flint  
+can be used to craft arrows  
+"recipe image"  
 
 ## Ostrich Egg
 can be stolen from an ostrich nest(right-clicking), when there is an egg inside  
