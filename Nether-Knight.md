@@ -13,7 +13,7 @@ Will spawn equipped with an enchanted axe and an enchanted sword.
  - the enchanted sword
  - 0 - 3 Bone
 
-## Default Spawn-Biomes
+## Spawning
 spawns in nether fortresses
 
 [heart]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130125
