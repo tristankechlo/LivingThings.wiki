@@ -1,4 +1,4 @@
-# LivingThings Wiki [WORK - IN - PROGRESS]
+# LivingThings Wiki
 in this wiki you can find information about the mobs and items added by this mod
 ## Mobs
 | [Elephant](https://github.com/tristankechlo/Living-Things/wiki/Elephant) | [Giraffe](https://github.com/tristankechlo/Living-Things/wiki/Giraffe) | [Lion](https://github.com/tristankechlo/Living-Things/wiki/Lion) | [Shark](https://github.com/tristankechlo/Living-Things/wiki/Shark) | [Penguin](https://github.com/tristankechlo/Living-Things/wiki/Penguin) |
