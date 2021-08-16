@@ -4,7 +4,7 @@
 | :- | :-: |
 | Health | 20 points `=>`  ![][heart] * 10 |
 | Damage | 5 points `=>` ![][heart]![][heart]![][half] |
-| Breeding Items | Beef![][beef], Rabbit![][rabbit], Chicken![][chicken] |
+| Breeding Items | Beef ![][beef], Rabbit ![][rabbit], Chicken ![][chicken] |
 
 ## Behaviour
 If you get to close to a lion, it will attack you.  
