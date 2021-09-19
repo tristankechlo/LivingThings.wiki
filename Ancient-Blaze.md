@@ -18,5 +18,8 @@ After it's death, four normal blazes are summoned to revenge the death of the an
 ## Spawning
 Can be created by placing a Jack o'Lantern on top of two glowstone blocks.
 
+## Changelog
+ - `1.16.3 - 1.2.1` => first implementation
+
 [heart]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130125
 [half]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/24/Half_Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130124
