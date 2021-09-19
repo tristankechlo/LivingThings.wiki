@@ -23,6 +23,10 @@ Monkeys will start dancing near music boxes that play music.
  - Bamboo Jungle
  - Bamboo Jungle Hills
 
+## Changelog
+ - `1.16.4 - 1.3.0` => first implementation
+ - `1.16.4 - 1.3.1` => added drops
+
 [heart]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130125
 [half]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/24/Half_Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130124
 [apple]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/af/Apple_JE3_BE3.png/revision/latest/scale-to-width/20?cb=20200519232834
