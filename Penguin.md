@@ -21,7 +21,7 @@ Only one of the following types
  - Snowy Taiga Hills
  - Snowy Taiga Mountains
 
-## Other
+## Changelog
  - implemented in mod-version `1.16.2 - 1.1.0`
  - added sounds in `1.16.2 - 1.1.0`
  - tweaked spawns in `1.16.2 - 1.1.1`
