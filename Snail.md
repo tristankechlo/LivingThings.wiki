@@ -23,6 +23,10 @@ Can be dyed with vanilla dye by right-clicking / sneak-right-clicking
  - River
  - Mushroom Fields
 
+## Changelog
+ - `1.16.4 - 1.3.0` => first implementation
+ - `1.16.5 - 1.3.1` => added drops
+
 [heart]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130125
 [half]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/24/Half_Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130124
 [apple]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/af/Apple_JE3_BE3.png/revision/latest/scale-to-width/20?cb=20200519232834
