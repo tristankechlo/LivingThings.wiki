@@ -15,5 +15,9 @@ Can spawn in 2 different colors and 4 different sizes.
 ## Default Spawn-Biomes
 basically all vanilla ocean biomes
 
+## Changelog
+ - `1.16.3 - 1.1.7` => first implementation with 2 different colors and 4 different sizes
+ - `1.16.5 - 1.3.1` => added drops
+
 [heart]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130125
 [half]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/24/Half_Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130124
