@@ -80,7 +80,7 @@ can be obtained by cooking Raw Giraffe Meat
 restores 6 hunger points (![][food] ![][food] ![][food])
 
 ## Seahorse Bucket
-can be obtained by right-clicking a seahorse with a water bucket  
+can be obtained by right-clicking a [[Seahorse|Seahorse]] with a water bucket  
 the captured seahorse can be released through right-clicking again  
 
 [food]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/c4/Hunger_%28icon%29.png/revision/latest/scale-to-width/16?cb=20200823173837
