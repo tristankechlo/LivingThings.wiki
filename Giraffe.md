@@ -21,6 +21,7 @@ Has a small chance to appear as an albino.
 
 ## Changelog
  - `1.16.2 - 1.1.0` => added multiple color variants
+ - `1.16.5 - 1.3.3` => added giraffe meat as loot from drops
 
 [heart]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130125
 [half]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/24/Half_Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130124
