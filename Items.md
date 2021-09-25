@@ -22,7 +22,7 @@ can be used to craft arrows
 
 ## Ostrich Egg
 can be stolen from an ostrich nest(right-clicking), when there is an egg inside  
-can be placed in an ostrich nest, a baby ostrich will hatch after some time  
+can be placed in an ostrich nest, a baby [[Ostrich|Ostrich]] will hatch after some time  
 
 ## Ancient Helmet
 dropped by an [[Ancient-Blaze|Ancient-Blaze]] when it dies  
