@@ -59,5 +59,15 @@ restores 4 hunger points (![][food] ![][food])
 can be obtained by cooking Raw Elephant Meat  
 restores 7 hunger points (![][food] ![][food] ![][food] ![][half])  
 
+## Lion Meat
+
+## Cooked Lion Meat
+
+## Giraffe Meat
+
+## Cooked Giraffe Meat
+
+## Seahorse Bucket
+
 [food]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/c4/Hunger_%28icon%29.png/revision/latest/scale-to-width/16?cb=20200823173837
 [half]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/50/Half_Hunger_%28icon%29.png/revision/latest/scale-to-width/16?cb=20200823173836
