@@ -20,7 +20,7 @@ Only one of the following types
  - Mushroom Field Shores
 
 ## Changelog
- - `1.16.5 - 1.3.3` => first implementation
+ - `1.16.5 - 1.4.0` => first implementation
 
 [heart]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130125
 [half]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/24/Half_Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130124
