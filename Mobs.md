@@ -11,7 +11,7 @@ these mobs are not are threat to anyone
 these mobs are friendly, until they get attacked, then they will defend themselves
 | [Elephant](https://github.com/tristankechlo/Living-Things/wiki/Elephant) | [Giraffe](https://github.com/tristankechlo/Living-Things/wiki/Giraffe) | [Crab](https://github.com/tristankechlo/Living-Things/wiki/Crab) | [Raccoon](https://github.com/tristankechlo/Living-Things/wiki/Raccoon) | |
 | :-: | :-: | :-: | :-: | :-: |
-| [![Elephant](https://i.ibb.co/C1ZPk58/x150-elephant-screenshot-saddled.png)](https://github.com/tristankechlo/Living-Things/wiki/Elephant) | [![Giraffe](https://i.ibb.co/7KVzm3X/x150-giraffe-screenshot.png)](https://github.com/tristankechlo/Living-Things/wiki/Giraffe) | [![Crab](https://i.ibb.co/ZgktRkJ/x150-crab-screenshot.png)](https://github.com/tristankechlo/Living-Things/wiki/Crab) | [![Raccoon](https://i.ibb.co/wNVkBd4/x150-raccoon-screenshot.png)](https://github.com/tristankechlo/Living-Things/wiki/Raccoon) | ![Empty](https://i.ibb.co/vDsCBGT/empty.png) |
+| [![Elephant](https://i.ibb.co/C1CKqhj/x150-elephant-screenshot-v1-5-0.pngg)](https://github.com/tristankechlo/Living-Things/wiki/Elephant) | [![Giraffe](https://i.ibb.co/7KVzm3X/x150-giraffe-screenshot.png)](https://github.com/tristankechlo/Living-Things/wiki/Giraffe) | [![Crab](https://i.ibb.co/ZgktRkJ/x150-crab-screenshot.png)](https://github.com/tristankechlo/Living-Things/wiki/Crab) | [![Raccoon](https://i.ibb.co/wNVkBd4/x150-raccoon-screenshot.png)](https://github.com/tristankechlo/Living-Things/wiki/Raccoon) | ![Empty](https://i.ibb.co/vDsCBGT/empty.png) |
 
 ## Hostile Mobs
 these mobs are always aggressive
