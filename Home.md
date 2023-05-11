@@ -1,6 +1,6 @@
 # LivingThings Wiki
 in this wiki you can find information about the mobs and items added by this mod  
-_(click on the mobs/item image to get to their respective page)_
+_(click on the mob/item image to get to their respective page)_
 
 ## Mobs
 
