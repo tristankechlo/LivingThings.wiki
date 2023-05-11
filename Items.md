@@ -10,7 +10,7 @@
 | [![Banana](https://i.ibb.co/190J4sC/x150-banana.png)](https://github.com/tristankechlo/Living-Things/wiki/Items#banana) | [![Seahorse Bucket](https://i.ibb.co/nPP8GRZ/x150-seahorse-bucket.png)](https://github.com/tristankechlo/LivingThings/wiki/Items#seahorse-bucket) |  |  |  |
 
 ## Lexicon
-"recipe image"  
+can be crafted by combining a book and a Lapiz Lazuli in a crafting table  
 the mod [Patchouli (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/patchouli) is needed to open the lexicon  
 the lexicon can be used to find info about mobs and items ingame  
 you can right-click any LivingThings mob with the lexicon and the corresponding page will open  
