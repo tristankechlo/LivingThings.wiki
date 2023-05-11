@@ -34,7 +34,7 @@ these mobs are not are threat to anyone
             </td>
             <td>
                 <a href="https://github.com/tristankechlo/LivingThings/wiki/Owl" title="Owl">
-                    <img src="https://i.ibb.co/PYjzN6N/x150-owl-brown.png" alt="Owl">
+                    <img src="https://i.ibb.co/PYjzN6N/x150-owl-brown.png#132" alt="Owl">
                 </a>
             </td>
         </tr>
