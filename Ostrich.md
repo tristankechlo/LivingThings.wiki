@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/4YZ3Jjb/x150-ostrich-screenshot.png"></br>
+<img align="right" width="200" height="200" src="https://i.ibb.co/bgMPvMv/ostrich.png"></br>
 ## Stats
 | Name | Value |
 | :- | :-: |

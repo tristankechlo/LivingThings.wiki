@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/wNVkBd4/x150-raccoon-screenshot.png"></br>
+<img align="right" width="200" height="200" src="https://i.ibb.co/ws08ZkT/raccoon.png"></br>
 ## Stats
 | Name | Value |
 | :- | :-: |

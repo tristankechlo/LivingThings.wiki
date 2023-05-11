@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/Jpn5BF8/x150-monkey-screenshot.png"></br>
+<img align="right" width="200" height="200" src="https://i.ibb.co/X4LpgVw/monkey.png"></br>
 ## Stats
 | Name | Value |
 | :- | :-: |

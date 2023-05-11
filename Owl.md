@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/xHLCFVv/x150-owl.gif"></br>
+<img align="right" width="200" height="200" src="https://i.ibb.co/LpTmSs1/owl.gif"></br>
 ## Stats
 | Name | Value |
 | :- | :-: |

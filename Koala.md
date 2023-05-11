@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/3TTqm0g/x150-koala-screenshot.png"></br>
+<img align="right" width="200" height="200" src="https://i.ibb.co/2PMtrrz/koala.png"></br>
 ## Stats
 | Name | Value |
 | :- | :-: |

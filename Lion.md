@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/G7xCNYp/x150-lion-screenshot.png"></br>
+<img align="right" width="200" height="200" src="https://i.ibb.co/7kYtM08/lion.gif"></br>
 ## Stats
 | Name | Value |
 | :- | :-: |
@@ -22,6 +22,7 @@ Has a small chance to appear as an albino.
 ## Changelog
  - `1.16.2 - 1.1.0` => added sounds and multiple color variants
  - `1.16.5 - 1.4.0` => added lion meat as loot from drops
+ - `1.19.4 - 2.0.0` => new improved texture
 
 [heart]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130125
 [half]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/24/Half_Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130124

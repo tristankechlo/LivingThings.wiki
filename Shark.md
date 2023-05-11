@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/bdPLmJ5/x150-shark-screenshot.png"></br>
+<img align="right" width="200" height="200" src="https://i.ibb.co/7123hnX/shark.png"></br>
 ## Stats
 | Name | Value |
 | :- | :-: |

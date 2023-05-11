@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/zS69zcH/x150-shroomie.gif"></br>
+<img align="right" width="200" height="200" src="https://i.ibb.co/hZF7853/shroomie.gif"></br>
 ## Stats
 | Name | Value |
 | :- | :-: |

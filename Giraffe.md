@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/FWxxM1j/x150-giraffe.gif"></br>
+<img align="right" width="200" height="200" src="https://i.ibb.co/xL3SFyR/giraffe.gif"></br>
 ## Stats
 | Name | Value |
 | :- | :-: |

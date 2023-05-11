@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/DY2ZvBQ/x150-crab.gif"></br>
+<img align="right" width="200" height="200" src="https://i.ibb.co/hMYm4wT/crab.gif"></br>
 ## Stats
 | Name | Value |
 | :- | :-: |
@@ -25,6 +25,7 @@ Will be angry when you hurt them.
  - `1.16.3 - 1.1.6` => first implementation
  - `1.16.3 - 1.1.6` => added crab meat and shell as drops
  - `1.16.3 - 1.1.7` => crabs can now spawn in different sizes
+ - `1.19.4 - 2.0.0` => new improved texture
 
 [heart]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130125
 [half]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/24/Half_Heart_%28icon%29.png/revision/latest/scale-to-width/20?cb=20200823130124

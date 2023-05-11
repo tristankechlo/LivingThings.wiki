@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://i.ibb.co/tYS2LcY/x150-nether-knight-screenshot.png"></br>
+<img align="right" width="200" height="200" src="https://i.ibb.co/mN99n77/nether-knight.png"></br>
 ## Stats
 | Name | Value |
 | :- | :-: |
