@@ -85,7 +85,7 @@ _(click on the mob/item image to get to their respective page)_
         <tr>
             <td>
                 <a href="https://github.com/tristankechlo/Living-Things/wiki/Owl" >
-                    <img src="https://i.ibb.co/PYjzN6N/x150-owl-brown.png" alt="Owl">
+                    <img src="https://i.ibb.co/PYjzN6N/x150-owl-brown.png#12" alt="Owl">
                 </a>
             </td>
             <td>
